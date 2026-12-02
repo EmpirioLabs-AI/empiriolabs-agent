@@ -15,3 +15,13 @@ updates:
       # typescript-eslint supports TypeScript below 6.1 (8.74.0, 2026-12-01); take TypeScript 7 once it supports it.
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
+    groups:
+      # The AI SDK packages share types, so they move together: ai and @ai-sdk/mcp each
+      # failed the type-check alone (2026-12-02). A major still comes alone, for review.
+      ai-sdk:
+        patterns:
+          - "ai"
+          - "@ai-sdk/*"
+        update-types:
+          - "minor"
+          - "patch"
