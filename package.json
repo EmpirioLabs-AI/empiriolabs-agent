@@ -24,7 +24,7 @@
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
-    "@ai-sdk/mcp": "2.0.93",
+    "@ai-sdk/mcp": "2.0.106",
     "@ai-sdk/openai-compatible": "3.0.96",
     "@ai-sdk/react": "4.0.189",
     "ai": "7.0.165",
