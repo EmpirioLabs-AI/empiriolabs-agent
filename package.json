@@ -24,10 +24,10 @@
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
-    "@ai-sdk/mcp": "2.0.113",
-    "@ai-sdk/openai-compatible": "3.0.103",
+    "@ai-sdk/mcp": "2.0.117",
+    "@ai-sdk/openai-compatible": "3.0.107",
     "@ai-sdk/react": "4.0.199",
-    "ai": "7.1.4",
+    "ai": "7.1.8",
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
